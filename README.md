@@ -1,4 +1,4 @@
-# 🚢 Electro-Hydraulic Proportional Actuation System for Autonomous Sailing Vessels
+# 🚢 Electro-Hydraulic system sail boat 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Robotics-Autonomous%20Systems-blue?style=for-the-badge&logo=analytics&logoColor=white" alt="Autonomous Systems" />
